@@ -1,0 +1,52 @@
+{
+  "name": "eat-ass-money-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted single-owner personal and business money management platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "owner:bootstrap": "tsx scripts/bootstrap-owner.ts",
+    "setup:owner": "tsx scripts/bootstrap-owner.ts",
+    "release:check": "tsx scripts/release-check.ts",
+    "release:export-public": "tsx scripts/export-public-tree.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.17",
+    "@neon/env": "^2.1.20",
+    "@neondatabase/serverless": "^1.0.1",
+    "@tanstack/react-query": "^5.108.5",
+    "better-auth": "^1.3.0",
+    "date-fns": "^4.1.0",
+    "drizzle-orm": "^0.45.2",
+    "framer-motion": "^15.0.1",
+    "jspdf": "^3.0.2",
+    "lucide-react": "^0.468.0",
+    "next": "^15.5.9",
+    "postgres": "^3.4.7",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^2.15.4",
+    "xlsx": "^0.18.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.7",
+    "autoprefixer": "^10.4.21",
+    "dotenv": "^16.6.1",
+    "drizzle-kit": "^0.31.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.2"
+  }
+}

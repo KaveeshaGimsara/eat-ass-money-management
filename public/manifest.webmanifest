@@ -1,0 +1,70 @@
+{
+  "id": "/",
+  "name": "EA Money Management",
+  "short_name": "EA Money",
+  "description": "Private single-owner personal and business money management with instant mobile quick entry",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EDF2F6",
+  "theme_color": "#08090B",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo-mark.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick Expense",
+      "short_name": "Expense",
+      "description": "Log an expense in seconds",
+      "url": "/quick/expense",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Quick Income",
+      "short_name": "Income",
+      "description": "Log income immediately",
+      "url": "/quick/income",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Quick Transfer",
+      "short_name": "Transfer",
+      "description": "Move money between accounts",
+      "url": "/quick/transfer",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Ass AI Entry",
+      "short_name": "Ass AI",
+      "description": "Type in English or Sinhala",
+      "url": "/quick/ai",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Quick Entry Hub",
+      "short_name": "Quick Hub",
+      "description": "All quick entry shortcuts & templates",
+      "url": "/quick",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

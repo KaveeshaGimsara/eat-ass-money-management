@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+dist
+coverage
+.DS_Store
+*.log
+*.tsbuildinfo
+*.sql.dump
+*.sqlite
+.drizzle
+.neon
+.release-private-patterns.json

@@ -214,10 +214,6 @@ bc1q8sw2762qhn9vvj7z3pxj4d44z0gjfucxxlm5qx
 0x180c393626c0a83d2eC81Ab0CeB9a0Fd12803288
 ```
 
-> **Warning:** Please verify the recipient address and select the correct blockchain network before sending. Cryptocurrency transactions are generally irreversible.
-
----
-
 ## Contributing & Attribution
 
 - Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before opening pull requests.
